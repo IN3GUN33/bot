@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "telegram-shop-bot"
+version = "1.0.0"
+description = "Telegram бот для интернет-магазина с полным функционалом управления товарами, заказами и пользователями"
+authors = ["Shop Bot Developer"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+aiogram = "2.25.1"
+captcha = "0.3"
+matplotlib = ">=3.8.4"
+phonenumbers = ">=8.13.39"
+pymorphy2 = ">=0.9.1"
+pyparsing = ">=3.0.0"
+flask = ">=2.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+start-bot = "main:main"
